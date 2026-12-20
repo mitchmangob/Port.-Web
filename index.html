@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mitch Mangob | Web Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Mitch Mangob, a front-end developer and BS IT student building fast, accessible, responsive websites and web apps.">
+  <meta property="og:title" content="Mitch Mangob | Web Developer Portfolio">
+  <meta property="og:description" content="Front-end developer and IT student turning ideas into clean, responsive, accessible web pages.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#050914">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232563ff'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23fff' font-family='sans-serif' font-weight='800' font-size='28'%3EMM%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#top">Skip to main content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="spotlight" id="spotlight" aria-hidden="true"></div>
+
+  <header class="nav" id="siteHeader">
+    <div class="nav-inner">
+      <a class="logo" href="#top" aria-label="Mitch Mangob home">
+        <span class="logo-badge">MM</span>
+        <span class="logo-text">Mitch Mangob</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mainNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="mainNav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero reveal is-visible">
+      <div class="hero-copy">
+        <div class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          Open to internships &amp; freelance work
+        </div>
+        <p class="hello">Hi, I'm Mitch Mangob.</p>
+        <h1>I build websites<br>that load fast<br>and make sense.</h1>
+        <p class="lead">Front-end developer and IT student. I turn ideas into clean, responsive, accessible web pages designed to feel sharp on every screen.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">
+            See my projects
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <button class="btn ghost copy-email-btn" type="button" data-email="mitchmangob@example.com">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span>Copy email</span>
+          </button>
+        </div>
+
+        <dl class="hero-metrics" aria-label="Quick highlights">
+          <div>
+            <dt>Projects Built</dt>
+            <dd>4+</dd>
+          </div>
+          <div>
+            <dt>Lighthouse Score</dt>
+            <dd>95+</dd>
+          </div>
+          <div>
+            <dt>Year Level</dt>
+            <dd>3rd Yr IT</dd>
+          </div>
+        </dl>
+      </div>
+
+      <aside class="hero-aside" aria-label="Developer profile photo and code card">
+        <div class="hero-photo-frame">
+          <div class="hero-photo-placeholder" aria-hidden="true">
+            <span class="placeholder-initials">MM</span>
+            <span class="placeholder-hint">Add <code>profile.jpg</code> to this folder</span>
+          </div>
+          <img
+            class="hero-photo"
+            src="profile.jpeg"
+            alt="Portrait of Mitch Mangob"
+            loading="eager"
+            decoding="async"
+            onerror="this.style.display='none'"
+          >
+        </div>
+
+        <div class="hero-card">
+          <div class="terminal-bar">
+            <span class="dot red"></span>
+            <span class="dot amber"></span>
+            <span class="dot green"></span>
+            <span class="terminal-title">mitch.config.js</span>
+          </div>
+          <pre class="terminal-body"><code><span class="tok-kw">const</span> <span class="tok-id">developer</span> = {
+  <span class="tok-key">name</span>: <span class="tok-str">"Mitch Mangob"</span>,
+  <span class="tok-key">role</span>: <span class="tok-str">"Front-end Developer"</span>,
+  <span class="tok-key">degree</span>: <span class="tok-str">"BS Information Technology"</span>,
+  <span class="tok-key">stack</span>: [<span class="tok-str">"HTML"</span>, <span class="tok-str">"CSS"</span>, <span class="tok-str">"JS"</span>, <span class="tok-str">"React"</span>],
+  <span class="tok-key">focus</span>: <span class="tok-str">"Speed &amp; Accessibility"</span>,
+  <span class="tok-key">available</span>: <span class="tok-bool">true</span>,
+};</code></pre>
+          <div class="hero-card-footer">
+            <span class="mono">reply_time: &lt; 48h</span>
+            <a href="#contact" class="card-link">Let's talk &rarr;</a>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="block reveal">
+      <div class="section-head">
+        <span class="eyebrow">01 / About</span>
+        <h2>Building at the intersection of design and code.</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-copy">
+          <p>I'm a third-year Information Technology student who enjoys the part of development where visual clarity and clean engineering meet. I like building small, useful things and finishing them properly—with thoughtful spacing, strong contrast, and solid responsiveness.</p>
+          <p>Right now, I'm deepening my skills in modern front-end workflows while picking up back-end fundamentals so I can take projects cleanly from wireframe to deployed app.</p>
+
+          <div class="principles">
+            <article class="principle">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              </div>
+              <div>
+                <h3>Performance-first</h3>
+                <p>Lightweight markup, minimal bloat, and fast first loads on mobile networks.</p>
+              </div>
+            </article>
+            <article class="principle">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+              <div>
+                <h3>Accessible by default</h3>
+                <p>Semantic HTML, clear focus states, readable contrast, and keyboard support.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <ul class="facts" aria-label="Quick facts about Mitch">
+          <li>
+            <strong>Studying</strong>
+            <span>BS Information Technology (3rd Year)</span>
+          </li>
+          <li>
+            <strong>Focus</strong>
+            <span>Front-end development &amp; UI polish</span>
+          </li>
+          <li>
+            <strong>Currently learning</strong>
+            <span>React, Node.js, and accessibility testing</span>
+          </li>
+          <li>
+            <strong>Open to</strong>
+            <span>Internships, collaborations &amp; freelance work</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="block reveal">
+      <div class="section-head">
+        <span class="eyebrow">02 / Skills</span>
+        <h2>Tools &amp; technologies I work with.</h2>
+      </div>
+
+      <div class="skills-layout">
+        <div class="skill-group">
+          <h3 class="group-title">Core Front-End</h3>
+          <div class="skills">
+            <div class="skill">
+              <div class="skill-meta"><span>HTML &amp; CSS</span><strong class="mono">90%</strong></div>
+              <div class="bar" role="progressbar" aria-label="HTML and CSS proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90"><i style="--w:90%"></i></div>
+            </div>
+            <div class="skill">
+              <div class="skill-meta"><span>Responsive Design</span><strong class="mono">85%</strong></div>
+              <div class="bar" role="progressbar" aria-label="Responsive Design proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85"><i style="--w:85%"></i></div>
+            </div>
+            <div class="skill">
+              <div class="skill-meta"><span>JavaScript (ES6+)</span><strong class="mono">75%</strong></div>
+              <div class="bar" role="progressbar" aria-label="JavaScript proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="75"><i style="--w:75%"></i></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="group-title">Workflow &amp; Design</h3>
+          <div class="skills">
+            <div class="skill">
+              <div class="skill-meta"><span>Git &amp; GitHub</span><strong class="mono">70%</strong></div>
+              <div class="bar" role="progressbar" aria-label="Git and GitHub proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70"><i style="--w:70%"></i></div>
+            </div>
+            <div class="skill">
+              <div class="skill-meta"><span>Figma</span><strong class="mono">60%</strong></div>
+              <div class="bar" role="progressbar" aria-label="Figma proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60"><i style="--w:60%"></i></div>
+            </div>
+            <div class="skill">
+              <div class="skill-meta"><span>React</span><strong class="mono">50%</strong></div>
+              <div class="bar" role="progressbar" aria-label="React proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><i style="--w:50%"></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="exploring">
+        <span class="exploring-label">Currently exploring:</span>
+        <div class="tag-cloud">
+          <span class="pill">React Hooks</span>
+          <span class="pill">Node.js</span>
+          <span class="pill">REST APIs</span>
+          <span class="pill">Web Accessibility</span>
+          <span class="pill">CSS Grid &amp; Motion</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="block reveal">
+      <div class="section-head">
+        <span class="eyebrow">03 / Education</span>
+        <h2>Academic background.</h2>
+      </div>
+
+      <ol class="edu-timeline">
+        <li class="edu-item">
+          <span class="edu-dot" aria-hidden="true"></span>
+          <div class="edu-card">
+            <div class="edu-top">
+              <div>
+                <h3>Bachelor of Science in Information Technology</h3>
+                <p class="edu-school"> Davao Oriental State Univesity</p>
+              </div>
+              <span class="type-tag mono">3rd Year &bull; Present</span>
+            </div>
+            <p class="edu-desc">Focusing on front-end web development, responsive UI design, and modern JavaScript fundamentals while building practical course and personal projects.</p>
+            <ul class="tech-list" aria-label="Relevant coursework">
+              <li>Web Development</li>
+              <li>Human-Computer Interaction</li>
+              <li>Database Systems</li>
+              <li>Data Structures</li>
+              <li>Software Engineering</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="edu-item">
+          <span class="edu-dot muted" aria-hidden="true"></span>
+          <div class="edu-card">
+            <div class="edu-top">
+              <div>
+                <h3>Senior High School &mdash; GAS Strand</h3>
+                <p class="edu-school"> Calapagan Nation High School </p>
+              </div>
+              <span class="year-tag mono">2022-20203</span>
+            </div>
+            <p class="edu-desc">Built a foundation in computer fundamentals, problem solving, and collaborative project work. Replace this entry with your track, honors, or key milestone.</p>
+          </div>
+        </li>
+
+        <li class="edu-item">
+          <span class="edu-dot muted" aria-hidden="true"></span>
+          <div class="edu-card">
+            <div class="edu-top">
+              <div>
+                <h3>Elementary School</h3>
+                <p class="edu-school"> Calapagan Elementary School</p>
+              </div>
+              <span class="year-tag mono">2016-17</span>
+            </div>
+            <p class="edu-desc">Build a lots of happy memories with my og friends.</p>
+          </div>
+        </li>
+
+      </ol>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="block reveal">
+      <div class="section-head section-head-row">
+        <div>
+          <span class="eyebrow">04 / Projects</span>
+          <h2>Selected work.</h2>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter projects by category">
+          <button class="chip active" type="button" data-filter="all" aria-pressed="true">All <span class="count" data-count="all">4</span></button>
+          <button class="chip" type="button" data-filter="web" aria-pressed="false">Web <span class="count" data-count="web">2</span></button>
+          <button class="chip" type="button" data-filter="app" aria-pressed="false">Apps <span class="count" data-count="app">2</span></button>
+        </div>
+      </div>
+
+      <p class="sr-only" id="filterStatus" aria-live="polite">Showing 4 projects.</p>
+
+      <ul class="projects" id="projectsList">
+        <li class="project" data-type="web" data-id="events-page">
+          <div class="project-preview preview-events" aria-hidden="true">
+            <span class="preview-badge">Community Web</span>
+            <div class="mini-calendar">
+              <span>MON</span><span>TUE</span><span>WED</span><span>THU</span>
+              <i class="active"></i><i></i><i></i><i class="active"></i>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="type-tag">Web</span>
+              <span class="year-tag mono">2026</span>
+            </div>
+            <h3>Barangay Events Page</h3>
+            <p>A responsive site that lists community events, with a calendar view and a sign-up form.</p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+            <div class="project-actions">
+              <button class="text-btn open-modal" type="button" data-project="events-page">Details &rarr;</button>
+              <a class="code-link" href="https://github.com/your-username/events-page" target="_blank" rel="noopener noreferrer">View code</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="project" data-type="app" data-id="budget-buddy">
+          <div class="project-preview preview-budget" aria-hidden="true">
+            <span class="preview-badge">Client App</span>
+            <div class="mini-bars">
+              <i style="height:42%"></i>
+              <i style="height:78%"></i>
+              <i style="height:56%"></i>
+              <i style="height:92%"></i>
+              <i style="height:64%"></i>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="type-tag">App</span>
+              <span class="year-tag mono">2026</span>
+            </div>
+            <h3>Budget Buddy</h3>
+            <p>Tracks daily spending by category and shows a monthly summary chart. Data stays in the browser.</p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>JavaScript</li>
+              <li>Chart.js</li>
+              <li>LocalStorage</li>
+            </ul>
+            <div class="project-actions">
+              <button class="text-btn open-modal" type="button" data-project="budget-buddy">Details &rarr;</button>
+              <a class="code-link" href="https://github.com/your-username/budget-buddy" target="_blank" rel="noopener noreferrer">View code</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="project" data-type="web" data-id="coffee-landing">
+          <div class="project-preview preview-coffee" aria-hidden="true">
+            <span class="preview-badge">95+ Lighthouse</span>
+            <div class="mini-menu">
+              <span></span>
+              <span class="short"></span>
+              <span></span>
+              <span class="short"></span>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="type-tag">Web</span>
+              <span class="year-tag mono">2025</span>
+            </div>
+            <h3>Coffee Shop Landing Page</h3>
+            <p>A one-page site for a local café with a menu, map and opening hours. Scores 95+ on Lighthouse.</p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>HTML</li>
+              <li>CSS</li>
+            </ul>
+            <div class="project-actions">
+              <button class="text-btn open-modal" type="button" data-project="coffee-landing">Details &rarr;</button>
+              <a class="code-link" href="https://github.com/your-username/coffee-landing" target="_blank" rel="noopener noreferrer">View code</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="project" data-type="app" data-id="study-timer">
+          <div class="project-preview preview-timer" aria-hidden="true">
+            <span class="preview-badge">Productivity</span>
+            <div class="mini-clock mono">25:00</div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="type-tag">App</span>
+              <span class="year-tag mono">2025</span>
+            </div>
+            <h3>Study Timer</h3>
+            <p>A focus timer with work and break cycles, plus a log of completed sessions.</p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>JavaScript</li>
+              <li>CSS Grid</li>
+            </ul>
+            <div class="project-actions">
+              <button class="text-btn open-modal" type="button" data-project="study-timer">Details &rarr;</button>
+              <a class="code-link" href="https://github.com/your-username/study-timer" target="_blank" rel="noopener noreferrer">View code</a>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="block reveal">
+      <div class="section-head">
+        <span class="eyebrow">05 / Contact</span>
+        <h2>Let's work together.</h2>
+      </div>
+
+      <div class="contact-simple">
+        <p class="contact-lead">Have a project, collaboration, or internship opening? Send me an email and I'll reply within two days.</p>
+
+        <div class="contact-cards">
+          <a class="contact-item" href="mailto:mitchmangob@example.com">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">mitchmangob@example.com</span>
+          </a>
+          <button class="contact-item copy-email-btn" type="button" data-email="mitchmangob@example.com">
+            <span class="contact-label">Contact No.</span>
+            <span class="contact-value">09123456789</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <a class="footer-brand" href="#top" aria-label="Mitch Mangob home">
+        <span class="footer-badge">MM</span>
+        <span class="footer-name">Mitch Mangob</span>
+      </a>
+      <p class="footer-copy">&copy; <span id="year">2026</span> Mitch Mangob. All rights reserved.</p>
+      <a href="#top" class="footer-top">
+        <span>Back to top</span>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Back to top floating button -->
+  <button class="to-top" id="toTopBtn" type="button" aria-label="Scroll back to top" hidden>
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <!-- Project Details Modal -->
+  <dialog class="project-modal" id="projectModal" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-top">
+        <span class="type-tag" id="modalType">Web</span>
+        <button class="modal-close" id="modalClose" type="button" aria-label="Close project details">&times;</button>
+      </div>
+      <h3 id="modalTitle">Project title</h3>
+      <p class="modal-desc" id="modalDesc"></p>
+      <h4 class="modal-sub">Key highlights</h4>
+      <ul class="modal-highlights" id="modalHighlights"></ul>
+      <ul class="modal-tags tech-list" id="modalTags" aria-label="Technologies used"></ul>
+      <div class="modal-actions">
+        <a class="btn primary" id="modalCodeLink" href="#" target="_blank" rel="noopener noreferrer">View source code</a>
+        <button class="btn ghost" id="modalDoneBtn" type="button">Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

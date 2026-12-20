@@ -2,8 +2,8 @@
 
 A responsive personal portfolio built with plain HTML, CSS, and JavaScript. Electric blue and dark grid theme with zero build steps or external JavaScript dependencies.
 
-**Live site:** https://your-username.github.io/portfolio/  
-**Repository:** https://github.com/your-username/portfolio
+**Live site:** https://mitchmangob.github.io/portfolio/  
+**Repository:** https://github.com/mitchmangob/portfolio
 
 ## Features
 
